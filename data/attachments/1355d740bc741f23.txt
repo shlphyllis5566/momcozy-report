@@ -1,0 +1,2 @@
+INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/i_me')
+INFO     appium_android_test:base_page.py:119 获取文本 [momcozy_6595dcc1@euploading.com] 从元素: ('id', 'com.lute.momcozy:id/tvAccount')
