@@ -1,0 +1,7 @@
+INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/llProfile')
+INFO     appium_android_test:base_page.py:119 获取文本 [jeep] 从元素: ('xpath', "//*[@resource-id='com.lute.momcozy:id/settingBarFirstName']//android.widget.TextView[2]")
+INFO     appium_android_test:base_page.py:119 获取文本 [+8613410808050] 从元素: ('xpath', "//*[@resource-id='com.lute.momcozy:id/settingBarPhone']//android.widget.TextView[2]")
+ERROR    appium_android_test:base_page.py:47 元素查找超时: ('id', 'com.lute.momcozy:id/llProfile')
+ERROR    appium_android_test:base_page.py:47 元素查找超时: ('id', 'com.lute.momcozy:id/settingBarMyProfile')
+ERROR    appium_android_test:base_page.py:47 元素查找超时: ('id', 'com.lute.momcozy:id/llMemberLabel')
+ERROR    appium_android_test:base_page.py:47 元素查找超时: ('id', 'com.lute.momcozy:id/i_me')
