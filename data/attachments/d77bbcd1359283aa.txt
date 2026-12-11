@@ -1,0 +1,6 @@
+INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/i_me')
+INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/llProfile')
+ERROR    appium_android_test:base_page.py:47 元素查找超时: ('id', 'com.lute.momcozy:id/llProfile')
+ERROR    appium_android_test:base_page.py:47 元素查找超时: ('id', 'com.lute.momcozy:id/settingBarMyProfile')
+ERROR    appium_android_test:base_page.py:47 元素查找超时: ('id', 'com.lute.momcozy:id/llMemberLabel')
+ERROR    appium_android_test:base_page.py:47 元素查找超时: ('id', 'com.lute.momcozy:id/i_me')

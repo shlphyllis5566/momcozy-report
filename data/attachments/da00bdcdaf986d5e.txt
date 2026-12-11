@@ -1,0 +1,1 @@
+Redemption history（兑换历史）弹窗弹出并关闭成功，无报错
