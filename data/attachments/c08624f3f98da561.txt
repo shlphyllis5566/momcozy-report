@@ -1,0 +1,1 @@
+INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/i_me')
