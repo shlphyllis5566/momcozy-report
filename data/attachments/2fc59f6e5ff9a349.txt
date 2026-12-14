@@ -8,7 +8,7 @@ ERROR    appium_android_test:base_page.py:47 元素查找超时: ('id', 'com.lut
 INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/clickView')
 INFO     appium_android_test:base_page.py:103 点击元素: ('xpath', '//*[@resource-id="com.lute.momcozy:id/titleBarBarAddBaby"]//android.widget.TextView[2]')
 INFO     appium_android_test:base_page.py:115 输入文本 [测试] 到元素: ('id', 'com.lute.momcozy:id/etFirstName')
-INFO     appium_android_test:base_page.py:115 输入文本 [TestBaby112042] 到元素: ('id', 'com.lute.momcozy:id/etNickName')
+INFO     appium_android_test:base_page.py:115 输入文本 [TestBaby113851] 到元素: ('id', 'com.lute.momcozy:id/etNickName')
 INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/llGender')
 INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/tvRight')
 INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/llDate')
