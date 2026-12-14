@@ -1,7 +1,0 @@
-INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/rlPointsRedemption')
-INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/tvRule')
-INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/flPointsDetails')
-ERROR    appium_android_test:base_page.py:47 元素查找超时: ('id', 'com.lute.momcozy:id/tvPoints')
-INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/flIntegralDetails')
-INFO     appium_android_test:base_page.py:103 点击元素: ('-android uiautomator', 'new UiSelector().text("礼品卡")')
-INFO     appium_android_test:base_page.py:103 点击元素: ('-android uiautomator', 'new UiSelector().text("实物商品")')
