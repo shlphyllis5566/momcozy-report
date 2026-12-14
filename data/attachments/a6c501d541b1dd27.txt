@@ -1,2 +1,0 @@
-INFO     appium_android_test:base_page.py:119 获取文本 [jeep] 从元素: ('id', 'com.lute.momcozy:id/tvName')
-INFO     appium_android_test:base_page.py:119 获取文本 [+8613410808050] 从元素: ('id', 'com.lute.momcozy:id/tvAccount')
