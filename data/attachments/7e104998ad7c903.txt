@@ -27,7 +27,7 @@ INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.mom
 INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/llAddBaby')
 INFO     appium_android_test:base_page.py:115 输入文本 [Test] 到元素: ('id', 'com.lute.momcozy:id/etFirstName')
 INFO     appium_android_test:base_page.py:115 输入文本 [Baby] 到元素: ('id', 'com.lute.momcozy:id/etLastName')
-INFO     appium_android_test:base_page.py:115 输入文本 [TestBaby163324] 到元素: ('id', 'com.lute.momcozy:id/etNickName')
+INFO     appium_android_test:base_page.py:115 输入文本 [TestBaby165834] 到元素: ('id', 'com.lute.momcozy:id/etNickName')
 INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/llGender')
 INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/tvRight')
 INFO     appium_android_test:base_page.py:103 点击元素: ('id', 'com.lute.momcozy:id/llDate')
